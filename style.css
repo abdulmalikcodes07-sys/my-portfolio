@@ -208,6 +208,11 @@ span{
     margin-bottom:18px;
 }
 
+.skill-card p{
+    color: ghostwhite;
+    margin: 15px 0;
+}
+
 .progress{
     height:10px;
     background:#2d3748;
